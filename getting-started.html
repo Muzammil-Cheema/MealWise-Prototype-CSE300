@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MealWise Getting Started</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <aside class="sidebar" id="sidebar" aria-hidden="true">
+      <div class="sidebar__header">
+        <p class="sidebar__eyebrow">MealWise</p>
+        <h2>Your campus food guide</h2>
+      </div>
+      <nav class="sidebar__nav" aria-label="Primary">
+        <a href="index.html#dashboard">Home Dashboard</a>
+        <a href="getting-started.html">Getting Started</a>
+      </nav>
+      <div class="sidebar__panel">
+        <p class="sidebar__label">Demo profile</p>
+        <p>Vegetarian-friendly, nut-aware, high-protein goals, weekly dining budget support.</p>
+      </div>
+      <div class="sidebar__panel">
+        <p class="sidebar__label">Prototype note</p>
+        <p>This homepage uses mock data to show how recommendations, spending guidance, and vendor discovery could feel in a real student product.</p>
+      </div>
+    </aside>
+
+    <div class="backdrop" id="backdrop" hidden></div>
+
+    <main class="main-content">
+      <section class="hero-app">
+        <div class="dashboard-frame">
+          <header class="app-header">
+            <button class="icon-button menu-button" id="menuButton" aria-label="Open navigation">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+
+            <a class="brand-link" href="index.html#dashboard">MealWise</a>
+
+            <div class="header-actions">
+              <a class="personalize-toggle" href="index.html#dashboard">Open Dashboard</a>
+            </div>
+          </header>
+
+          <div class="dashboard-body">
+            <section class="info-section info-section--intro" id="intro">
+              <div class="info-heading">
+                <p class="section-tag">Introduction</p>
+                <h2>What MealWise is</h2>
+              </div>
+              <div class="info-card">
+                <p>
+                  MealWise is a food-focused app concept for college students who want one place to compare dining options, understand their spending, and get recommendations that match their routine.
+                </p>
+                <p>
+                  The prototype is designed for students living on or near campus who rely on meal plans, dining dollars, or a mix of campus and nearby restaurant options throughout the week.
+                </p>
+              </div>
+            </section>
+
+            <section class="info-section" id="getting-started">
+              <div class="info-heading">
+                <p class="section-tag">Getting started</p>
+                <h2>How a student would set up their account</h2>
+              </div>
+              <div class="steps-grid">
+                <article class="step-card">
+                  <span class="step-number">01</span>
+                  <h3>Create an account</h3>
+                  <p>Sign in with a campus or personal login to begin a personalized dining profile.</p>
+                </article>
+                <article class="step-card">
+                  <span class="step-number">02</span>
+                  <h3>Choose food preferences</h3>
+                  <p>Add dietary preferences, allergy information, and foods you want to prioritize or avoid.</p>
+                </article>
+                <article class="step-card">
+                  <span class="step-number">03</span>
+                  <h3>Set health goals</h3>
+                  <p>Select goals such as balanced eating, higher protein, calorie awareness, or budget-first choices.</p>
+                </article>
+                <article class="step-card">
+                  <span class="step-number">04</span>
+                  <h3>Add your meal plan</h3>
+                  <p>Connect your meal plan type and dining-dollar balance so the dashboard can estimate pacing and daily spending.</p>
+                </article>
+              </div>
+            </section>
+
+            <section class="info-section" id="features">
+              <div class="info-heading">
+                <p class="section-tag">Core features</p>
+                <h2>What the platform helps students do</h2>
+              </div>
+              <div class="feature-grid">
+                <article class="feature-card">
+                  <h3>Find food fast</h3>
+                  <p>Browse dining halls, cafes, and nearby restaurants in one place with menu visibility and quick comparison.</p>
+                </article>
+                <article class="feature-card">
+                  <h3>Get AI recommendations</h3>
+                  <p>Receive meal suggestions shaped by preferences, routines, and current context instead of scrolling through every option.</p>
+                </article>
+                <article class="feature-card">
+                  <h3>Check crowd levels</h3>
+                  <p>See where lines are lighter before you leave so you can avoid peak traffic and long waits.</p>
+                </article>
+                <article class="feature-card">
+                  <h3>Track dining dollars</h3>
+                  <p>Monitor spending trends, forecast future pace, and get gentle guidance on what is reasonable to spend today.</p>
+                </article>
+                <article class="feature-card">
+                  <h3>Log meals and nutrition</h3>
+                  <p>Keep a simple record of meals, calorie ranges, and nutrition progress without turning the app into a heavy tracker.</p>
+                </article>
+                <article class="feature-card">
+                  <h3>Leave and read reviews</h3>
+                  <p>Use ratings and short feedback to learn what students actually like and what items are consistently worth getting.</p>
+                </article>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
